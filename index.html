@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            border: 1px solid  rgb(154, 146, 146);
+            color: black;
+        }
+        td{
+            border: 1px solid rgb(154, 146, 146);
+            color: black;
+            
+        }
+        .td1{
+            background-color: rgb(156, 158, 237);
+            width: 100px;
+            padding-left: 60px;
+        }
+        .describe{
+            width: 440px;
+        }
+        .my-info{
+            padding-left: 95px;
+        }
+        .in-form{
+            width: 327px; 
+            height: 70px;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td class="td1">Name</td>
+            <td class="td1">Value</td>
+        </tr>
+        <tr>
+            <td>Name</td>
+            <td>
+                <input type="text">
+            </td>
+        </tr>
+        <tr>
+            <td>Sex</td>
+            <td>
+                <input type="radio" name="in-radio"> Male
+                <br>
+                <input type="radio" name="in-radio"> Female
+            </td>
+        </tr>
+        <tr>
+            <td>Eye color</td>
+            <td>
+                <select>
+                    <option value="text">green</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Check all that apply</td>
+            <td>
+                <input type="checkbox"> Over 6 feel tall
+                <br>
+                <input type="checkbox"> Over 200 pounds
+            </td>
+        </tr>
+        <tr class="describe">
+            <td colspan="2">
+                <label>Describe your athletic ability:</label>
+                <form>
+                    <input class="in-form" type="text">
+                </form>
+            </td>
+        </tr>
+        <tr>
+            <td class="my-info" colspan="2">
+                <a href="my-info.html">
+                    <button>Enter my information</button>
+                </a>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
